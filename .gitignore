@@ -1,0 +1,11 @@
+# data, weights and generated results are not part of the repository
+dataset/
+checkpoints*/
+results*/
+*.pth
+*.pt
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
